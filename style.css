@@ -1,0 +1,272 @@
+/* ===========================================================
+   RESET
+=========================================================== */
+*{ margin:0; padding:0; box-sizing:border-box; }
+
+/* ===========================================================
+   BODY
+=========================================================== */
+body{
+    background-image:url("bgtela1e2.png");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===========================================================
+   MENU
+=========================================================== */
+ul{
+    list-style:none;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:20px;
+    width:100%;
+    padding:20px 40px;
+    background:#333;
+}
+
+ul li a { display:block; text-decoration:none; transition:.3s; }
+
+ul li a:hover { transform:scale(1.08); }
+
+/* ===========================================================
+   BOTÕES
+=========================================================== */
+.imgbot{ width:90px; height:auto; }
+
+/* ===========================================================
+   TÍTULOS
+=========================================================== */
+h1{
+    font-size:80px; color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight:900;
+    margin-bottom:20px;
+    -webkit-text-stroke:4px black;
+    text-shadow:
+    4px 4px 0px black,
+    -4px 4px 0px black,
+    4px -4px 0px black,
+    -4px -4px 0px black;
+}
+
+.titulo { color:red; font-size:40px; }
+
+.cardTexto { display:inline-block; background:#d80000; padding:18px 24px;; border-radius:8px; max-width:700px;}
+
+.cardTexto p { color:white; font-size:20px; font-weight:bold; line-height:1.2; }
+
+.apresentacao { padding-left:40px; padding-top:50px; }
+
+/* ===========================================================
+   IMAGENS
+=========================================================== */
+.logo { width:80px; height:auto; }
+
+.img-thumb { width:380px; height:auto; }
+
+.img-canal { width:360px; height:auto; }
+
+.img-desenhos{ 
+    width:100%; 
+    min-height:80vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    padding:40px 80px;
+}
+
+/* ===========================================================
+   CONTEÚDO PRINCIPAL
+=========================================================== */
+.divPai
+{ 
+    width:100%; 
+    min-height:80vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    padding:40px 80px;
+}
+
+.video iframe
+{
+    width:560px;
+    height:315px;
+    border:none;
+    border-radius:15px;
+    box-shadow:0px 8px 20px rgba(0,0,0,.4);
+}
+
+/* ===========================================================
+   CARD
+=========================================================== */
+.card
+{
+    width:300px;
+    min-height:220px;
+    padding:20px;
+    border-radius:20px;
+    background:aquamarine;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+/* ===========================================================
+   BOTÕES
+=========================================================== */
+button
+{
+    background:chocolate;
+    color:bisque;
+    padding:12px 20px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover { transform:scale(1.05); }
+
+.button2 { border-radius:40px; }
+
+/* ===========================
+   RODAPÉ
+=========================== */
+footer
+{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-bottom:0px;
+}
+
+footer h2 { margin-bottom:20px; font-size:35px; }
+
+.redes
+{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-bottom:20px;
+}
+
+.redes img
+{
+    width:55px;
+    height:auto;
+    transition:.3s;
+}
+
+.redes img:hover { transform:scale(2); }
+
+footer p { color:#cfcfcf; font-size:20px; }
+
+/* ==========================================
+   CARD DE HABILIDADE
+========================================== */
+.habilidade
+{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    width:90%;
+    max-width:1400px;
+    margin:60px auto;
+    background:white;
+    border:8px solid black;
+    border-radius:35px;
+    padding:30px;
+}
+
+/* Logo */
+.logoPrograma
+{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid black;
+    flex-shrink:0;
+}
+
+/* Texto */
+.textoHabilidade { display:flex; flex-direction:column; gap:15px; }
+
+.textoHabilidade h2 { font-size:35px; font-weight:900; }
+
+.textoHabilidade p { font-size: 20px; line-height:1.4; font-weight:bold; }
+
+.projeto { width:90%; margin:auto; text-align:center; }
+
+.projeto h1 { font-size:70px; color:white; margin-bottom:40px; }
+
+.projetoCard
+{
+    display:flex;
+    background:white;
+    border:7px solid black;
+    border-radius:25px;
+    overflow:hidden;
+}
+
+.carrossel { width:600px; height:340px; position:relative; }
+
+.slide
+{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:none;
+}
+
+.slide.ativo { display:block; }
+
+.descricao
+{
+    width:55%;
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    text-align:left;
+}
+
+.textoGrande { font-size:26px; font-weight:bold; }
+
+.textoPequeno { margin-top:30px; font-size:20px; font-weight:bold; }
+
+.botaoJogar { margin-top:40px; }
+
+.botaoJogar img { width:250px; transition:.3s; }
+
+.botaoJogar img:hover { transform:scale(1.08); }
+
+.projeto h2 { color:white; font-size:50px; margin-top:30px; }
+
+.projeto
+{
+    background-size: cover;          /* cobre toda a seção */
+    background-position: center;     /* centraliza */
+    background-repeat: no-repeat;
+    padding: 60px 0;
+}
+
+.curso 
+{
+    font-size: 24px;
+    margin: 2px 0;
+    line-height: 1.7;
+    font-weight: 500;
+}
